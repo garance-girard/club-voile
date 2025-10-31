@@ -1,0 +1,15 @@
+.btn-primary {
+  background-color: rgba(92, 103, 125,0.5);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: rgb(151, 157, 172);
+}

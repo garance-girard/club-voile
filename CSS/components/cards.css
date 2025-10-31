@@ -1,0 +1,81 @@
+.cards {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap:30px;
+  padding: 20px;
+   background-color:#f5f5f5;
+}
+
+.card {
+  display: flex;
+  flex-direction: row; /* image à gauche, texte à droite */
+  background-color: #eaeaea;
+  border-radius: 7px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  flex-grow: 1;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* léger mouvement */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15); /* ombre plus marquée au hover */
+}
+
+.card img {
+  width: 200px;   /* carré */
+  height: 200px;  /* carré */
+  object-fit: cover; /* recadre l'image pour remplir le carré */
+  flex-shrink: 0;
+  margin-right: 25px; /* plus d'espace entre image et texte */
+  margin-left: 25px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  align-self: center; /* centre l'image verticalement dans la card */
+
+}
+
+.card-content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: justify;
+
+}
+
+.card-content h1 {
+  color: rgb(24, 78, 119);
+  margin: 0 0 10px;
+  font-size: 21px
+}
+
+.card-content h3 {
+  color: rgb(24, 78, 119);
+  margin: 0 0 10px;
+  font-weight: lighter;
+  font-size: 18px
+}
+
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column; /* image au-dessus du texte sur mobile */
+    align-items: center;
+    text-align: center;
+  }
+
+  .card img {
+    width: 100%;
+    height: auto;
+  }
+
+  .card-content {
+    text-align: center;
+    padding: 10px;
+  }
+}
+
+
+
